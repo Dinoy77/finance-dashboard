@@ -1,0 +1,80 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f4f6fb;
+  color: #1a1a2e;
+  transition: background 0.3s, color 0.3s;
+}
+
+body.dark {
+  background: #0f0f1a;
+  color: #e2e8f0;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+}
+
+body.dark .card {
+  background: #1a1a2e;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.3);
+}
+
+.btn {
+  padding: 8px 18px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: opacity 0.2s, transform 0.1s;
+}
+
+.btn:hover { opacity: 0.85; }
+.btn:active { transform: scale(0.97); }
+
+.btn-primary { background: #6366f1; color: white; }
+.btn-danger  { background: #ef4444; color: white; }
+.btn-success { background: #22c55e; color: white; }
+
+input, select {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1.5px solid #e2e8f0;
+  font-size: 14px;
+  outline: none;
+  background: white;
+  color: #1a1a2e;
+  transition: border 0.2s;
+}
+
+input:focus, select:focus {
+  border-color: #6366f1;
+}
+
+body.dark input, body.dark select {
+  background: #1a1a2e;
+  color: #e2e8f0;
+  border-color: #2d2d44;
+}
+
+.badge {
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.badge-income  { background: #dcfce7; color: #16a34a; }
+.badge-expense { background: #fee2e2; color: #dc2626; }
+
+body.dark .badge-income  { background: #14532d; color: #86efac; }
+body.dark .badge-expense { background: #450a0a; color: #fca5a5; }
