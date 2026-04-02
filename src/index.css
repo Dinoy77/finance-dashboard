@@ -78,3 +78,24 @@ body.dark input, body.dark select {
 
 body.dark .badge-income  { background: #14532d; color: #86efac; }
 body.dark .badge-expense { background: #450a0a; color: #fca5a5; }
+
+@media (max-width: 768px) {
+  main {
+    padding: 16px !important;
+  }
+
+  table {
+    font-size: 12px !important;
+  }
+
+  table th, table td {
+    padding: 8px 6px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  table th:nth-child(1),
+  table td:nth-child(1) {
+    display: none;
+  }
+}
